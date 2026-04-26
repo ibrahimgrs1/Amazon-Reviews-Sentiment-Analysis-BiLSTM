@@ -1,0 +1,14 @@
+# Veri seti (En kritiği bu, çünkü çok büyük!)
+*.json
+archive/
+
+# Python ve Keras dosyaları
+__pycache__/
+*.pyc
+*.h5
+*.keras
+
+# Spyder ve IDE dosyaları
+.spyderproject/
+.astropy/
+.ipynb_checkpoints/
